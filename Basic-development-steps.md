@@ -1,4 +1,4 @@
-1. Choose feature ticket you want to work on in projects tabs.
+1. Choose feature ticket you want to work on in the "New Tickets" column, if the ticket is still a "Draft" then click the menu button and click "Convert to Issue".
 2. Move the feature ticket into "Active" tab and assign yourself to the ticket.
 3. Go to VSCode
 4. `git checkout develop`
