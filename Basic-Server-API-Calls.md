@@ -1,6 +1,6 @@
 Here are the front end API calls currently setup and tested. You can find these in `client/src/utils/serverCalls.tsx`
 
-- `getRestaurants()`: uses [Google Nearby Search](https://developers.google.com/maps/documentation/places/web-service/search-nearby) and returns an array of places based on the object passed into the function. This API call requires an object to be sent that needs the following key value pairs:
+- `getRestaurants()`: uses [Google Nearby Search](https://developers.google.com/maps/documentation/places/web-service/search-nearby) and returns an array of places based on the object passed into the function. This API call requires an object to be sent that needs the following key value pairs this call defaults to 'restaurants' as the type of places it returns:
 
   * `latitude: string` (example: `'40.4865496'`) - REQUIRED!!
 
