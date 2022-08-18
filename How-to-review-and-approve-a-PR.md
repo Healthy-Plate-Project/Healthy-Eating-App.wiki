@@ -8,12 +8,11 @@
 8. Checkout to the feature branch, for example: `git checkout john/test`
 9. `git pull`
 10. Make sure your terminal is in the parent directory.
-11. `npm i`
-12. `npm run develop`
-13. Test new feature in browser.
-14. If it works and the code looks good to you, then don't make any changes and checkout back to develop `git checkout develop`
-15. If it doesn't work and/or the code needs revising, make comments on the PR page in Github and let the developer know.
-16. Go back to the "Conversation" tab and click the green "Merge Pull Request" button and you are now done.
+11. `npm run develop`
+12. Test new feature in browser.
+13. If it works and the code looks good to you, then don't make any changes and checkout back to develop `git checkout develop`
+14. If it doesn't work and/or the code needs revising, make comments on the PR page in Github and let the developer know.
+15. Go back to the "Conversation" tab and click the green "Merge Pull Request" button and you are now done.
 
 ***Notes: 
 
