@@ -17,3 +17,7 @@ If this parameter is omitted, places with a business_status of CLOSED_TEMPORARIL
   * `openNow: boolean` (example: `true`) - OPTIONAL - Returns only those places that are open for business at the time the query is sent. Places that do not specify opening hours in the Google Places database will not be returned if you include this parameter in your query.
 
   * `radius: number` (example: `20000`) - OPTIONAL - Defines the distance (in meters) within which to return place results. You may bias results to a specified circle by passing a `location` and a `radius` parameter. Doing so instructs the Places service to prefer showing results within that circle; results outside of the defined area may still be displayed.
+
+- `getRestaurant()`: uses [Google Place Details](https://developers.google.com/maps/documentation/places/web-service/details) and returns an object of a single restaurant found by the `place_id` string value from the search results:
+
+  * `place_id: string` (example: `'ChIJn58N1B9gUocRpAXOXPbFcOo'`) - REQUIRED!!
