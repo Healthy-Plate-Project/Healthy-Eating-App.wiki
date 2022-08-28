@@ -7,8 +7,8 @@ Note: This is assuming you have a fully functioning local app (in nodejs) workin
 # Building Locally
 * For making gcloud changes from local machine, you need the gcloud sdk installed. Get it [here](https://cloud.google.com/sdk/docs/install)
 * If you have not already, clone the repo from Github/Bitbucket onto your local machine, and cd into it or use vscode.
-* Run "npm install" to get necessary packages installed first time.
-* Run "npm run build" and this will create a "build" file inside your frontend file system for gcloud deployment later
+* Run `npm install` to get necessary packages installed first time.
+* Run `npm run build` and this will create a "build" file inside your frontend file system for gcloud deployment later
 * Create "app.yaml" in main folder alongside client and the readme.
 * Edit "app.yaml" with at least your runtime variable (for us, we used nodejs14) and the instance_class (for us we used F1, which is the free frontend server to use in app engine)
 
@@ -20,5 +20,5 @@ Note: This is assuming you have a fully functioning local app (in nodejs) workin
 * Enable the Cloud Build API (this is that automation that builds the infrastructure written in the build file created after running "npm run build"
 
 # Deployment
-* Back inside terminal on main section of folder you run "gcloud app deploy" and confirm when it asks if that is the correct project and billing account.
-* When successfully deployed, run "gcloud app browse" to open the instance and view your app running in the cloud!
+* Back inside terminal on main section of folder you run `gcloud app deploy` and confirm when it asks if that is the correct project and billing account.
+* When successfully deployed, run `gcloud app browse` to open the instance and view your app running in the cloud!
