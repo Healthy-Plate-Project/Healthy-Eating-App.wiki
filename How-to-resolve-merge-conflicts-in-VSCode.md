@@ -1,6 +1,3 @@
-# How to resolve merge conflicts in VSCode	
-
-## Basic steps
 - **Checkout into feature branch**: `git checkout <feature-branch>`
 - **Run a fetch**: `git fetch`
 - **Merge master branch**: `git merge origin/master`
