@@ -96,14 +96,16 @@ Uses our own [MongoDB](https://cloud.mongodb.com/v2/62f402e5e98473412423b702#met
 You need to put the function call and object prop into an awaited const variable, then you can access the incoming data or error message through that const variable. For example: 
 ```
 const createRestaurantReview = await createReview({
-      place_id: 'testID1',
-      restaurant_name: 'testName',
-      longitude: 'testLong',
-      latitude: 'testLat',
-      photo_reference: 'testPhoto',
-photo_reference: 'testPhoto',
-photo_reference: 'testPhoto',
-photo_reference: 'testPhoto',
+      place_id: 'ChIJn58N1B9gUocRpAXOXPbFcOo',
+      user_id: 'ChIJn58N1B9gUocRpAXOXPbFcOo',
+      review_text: 'This is a test',
+      overall_rating: 5,
+      dairy_free_rating: 5,
+      gluten_free_rating: undefined,
+      nut_free_rating: undefined,
+      pescatarian_rating: undefined,
+      vegan_rating: 3,
+      vegatarian_rating: undefined,
     })
-console.log(saveRestaurantResults)
+console.log(createRestaurantReview)
 ```
