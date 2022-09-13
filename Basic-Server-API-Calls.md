@@ -69,3 +69,41 @@ const saveRestaurantResults = await saveRestaurant({
     })
 console.log(saveRestaurantResults)
 ```
+
+## `createReview()`
+Uses our own [MongoDB](https://cloud.mongodb.com/v2/62f402e5e98473412423b702#metrics/replicaSet/62f404225f54a96dbec10d6f/explorer/healthyDB/reviews/find) to save review data from the user. Is associates the review to the user_id and the place_id. It returns an object of the data that was saved in the database. This API call requires an object to be sent that needs the following key value pairs to save in the database:
+
+  * `place_id: string` (example: `'ChIJn58N1B9gUocRpAXOXPbFcOo'`) - REQUIRED!!
+
+  * `user_id: string` (example: `'ChIJn58N1B9gUocRpAXOXPbFcOo'`) - REQUIRED!!
+
+  * `review_text: string` (example: `'This is a test'`) - OPTIONAL!!
+
+  * `overall_rating: number` - either `undefined` or 1-5 (example: `5`) - OPTIONAL!!
+
+  * `dairy_free_rating: number` - either `undefined` or 1-5 (example: `5`) - OPTIONAL!!
+
+  * `gluten_free_rating: number` - either `undefined` or 1-5 (example: `5`) - OPTIONAL!!
+
+  * `nut_free_rating: number` - either `undefined` or 1-5 (example: `5`) - OPTIONAL!!
+
+  * `pescatarian_rating: number` - either `undefined` or 1-5 (example: `5`) - OPTIONAL!!
+
+  * `vegan_rating: number` - either `undefined` or 1-5 (example: `5`) - OPTIONAL!!
+
+  * `vegatarian_rating: number` - either `undefined` or 1-5 (example: `5`) - OPTIONAL!!
+
+You need to put the function call and object prop into an awaited const variable, then you can access the incoming data or error message through that const variable. For example: 
+```
+const createRestaurantReview = await createReview({
+      place_id: 'testID1',
+      restaurant_name: 'testName',
+      longitude: 'testLong',
+      latitude: 'testLat',
+      photo_reference: 'testPhoto',
+photo_reference: 'testPhoto',
+photo_reference: 'testPhoto',
+photo_reference: 'testPhoto',
+    })
+console.log(saveRestaurantResults)
+```
