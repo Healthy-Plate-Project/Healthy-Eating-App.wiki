@@ -71,7 +71,7 @@ console.log(saveRestaurantResults)
 ```
 
 ## `createReview()`
-Uses our own [MongoDB](https://cloud.mongodb.com/v2/62f402e5e98473412423b702#metrics/replicaSet/62f404225f54a96dbec10d6f/explorer/healthyDB/reviews/find) to save review data from the user. Is associates the review to the user_id and the place_id. It returns an object of the data that was saved in the database. This API call requires an object to be sent that needs the following key value pairs to save in the database:
+Uses our own [MongoDB](https://cloud.mongodb.com/v2/62f402e5e98473412423b702#metrics/replicaSet/62f404225f54a96dbec10d6f/explorer/healthyDB/reviews/find) to save review data from the user. It associates the review to the user_id and the place_id. It returns an object of the data that was saved in the database. This API call requires an object to be sent that needs the following key value pairs to save in the database:
 
   * `place_id: string` (example: `'ChIJn58N1B9gUocRpAXOXPbFcOo'`) - REQUIRED!!
 
@@ -108,4 +108,18 @@ const createRestaurantReview = await createReview({
       vegatarian_rating: undefined,
     })
 console.log(createRestaurantReview)
+```
+
+## `updateReview()`
+Uses our own [MongoDB](https://cloud.mongodb.com/v2/62f402e5e98473412423b702#metrics/replicaSet/62f404225f54a96dbec10d6f/explorer/healthyDB/reviews/find) to update review data from the user. It finds the review by the review_id as the second prop (`reviewId`), then updates whatever data you pass through the object in the first prop (`req`), you can pass through any key/value pair that is listed in `createReview()` above. It returns an object of the data that was saved in the database. 
+
+You need to put the function call and object prop into an awaited const variable, then you can access the incoming data or error message through that const variable. For example: 
+```
+const updateRestaurantReview = await updateReview(
+'ChIJn58N1B9gUocRpAXOXPbFcOo',
+{
+   gluten_free_rating: 5,
+   vegan_rating: 3,
+})
+console.log(updateRestaurantReview)
 ```
