@@ -11,11 +11,11 @@ Uses [Google Nearby Search](https://developers.google.com/maps/documentation/pla
 Explicitly including location information using this parameter may conflict with the location, radius, and rankby parameters, causing unexpected results.
 If this parameter is omitted, places with a business_status of CLOSED_TEMPORARILY or CLOSED_PERMANENTLY will not be returned.
 
-  * `maxPrice: number` (example: `4`) - OPTIONAL - Restricts results to only those places within the specified range. Valid values range between 0 (most affordable) to 4 (most expensive), inclusive.
+  * `max_price: number` (example: `4`) - OPTIONAL - Restricts results to only those places within the specified range. Valid values range between 0 (most affordable) to 4 (most expensive), inclusive.
 
-  * `minPrice: number` (example: `0`) - OPTIONAL - Restricts results to only those places within the specified range. Valid values range between 0 (most affordable) to 4 (most expensive), inclusive.
+  * `min_price: number` (example: `0`) - OPTIONAL - Restricts results to only those places within the specified range. Valid values range between 0 (most affordable) to 4 (most expensive), inclusive.
 
-  * `openNow: boolean` (example: `true`) - OPTIONAL - Returns only those places that are open for business at the time the query is sent. Places that do not specify opening hours in the Google Places database will not be returned if you include this parameter in your query.
+  * `open_now: boolean` (example: `true`) - OPTIONAL - Returns only those places that are open for business at the time the query is sent. Places that do not specify opening hours in the Google Places database will not be returned if you include this parameter in your query.
 
   * `radius: number` (example: `20000` or `convertMilesToMeters(15)`) - OPTIONAL - Defines the distance (in meters) within which to return place results. You may bias results to a specified circle by passing a `location` and a `radius` parameter. Doing so instructs the Places service to prefer showing results within that circle; results outside of the defined area may still be displayed. You can use the `convertMilesToMeters()` function directly in the object to make things simpler.
 
@@ -25,9 +25,9 @@ const getRestaurantsResults = await getRestaurants({
       latitude: '40.4865496',
       longitude: '-111.9164662',
       keyword: 'thai',
-      maxPrice: 3,
-      minPrice: 2,
-      openNow: true,
+      max_price: 3,
+      min_price: 2,
+      open_now: true,
       radius: convertMilesToMeters(10),
     })
 console.log(getRestaurantsResults.results)
