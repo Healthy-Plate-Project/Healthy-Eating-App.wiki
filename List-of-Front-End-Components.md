@@ -56,4 +56,7 @@
 # / Proposed Components
 
 Favorites Results
+
 Advanced Search
+
+Single Restaurant
