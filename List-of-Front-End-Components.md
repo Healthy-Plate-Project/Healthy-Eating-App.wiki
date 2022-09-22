@@ -1,5 +1,5 @@
 
-## / components
+# / Current Components
 
 * / Button
   - Button.tsx
@@ -52,4 +52,8 @@
   / ReviewsList
   -  ReviewsList.tsx
   -  ReviewsListParent.tsx
-	
+
+# / Proposed Components
+
+Favorites Results
+Advanced Search
