@@ -15,6 +15,6 @@ Here is an example of the `<GooglePhoto>` element:
 ></GooglePhoto>
 ```
 
-By default it uses a test file to save on Google API calls being made on our account. To turn this off and to use real photos from Google, change the `const testPhotoData = true` in `serverCalls.tsx` to `false`. 
+By default it uses a test file to save on Google API calls being made on our account. To turn this off and to use real photos from Google, change the `exports.testAPI = true;` in `index.js` in the `server` directory to `false`. 
 
 !!!! Please make sure to change back to `true` after testing so that it stays `true` in the `develop` branch !!!!!!
