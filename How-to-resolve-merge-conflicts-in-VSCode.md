@@ -1,7 +1,9 @@
-- **Checkout into feature branch**: `git checkout <feature-branch>`
-- **Run a fetch**: `git fetch`
-- **Merge master branch**: `git merge origin/develop`
-- **Fix merge conflicts**: Fix conflicts in files listed under Merge in the Source Control tab then click the plus sign button to stage the fixed change
-- **Commit changes**: Blue commit button or `git commit -m <message>`
-- **Push changes**: `git push`
-- **Check DevOps**: Check PR in DevOps to make sure no more merge conflicts exist
+- **Checkout into feature branch**: Type `git checkout <feature-branch>` into terminal
+- **Run a fetch**: Type `git fetch` into terminal
+- **Merge master branch**: Type `git merge origin/develop` into terminal
+- **Fix merge conflicts**: Fix conflicts in files listed under Merge in the Source Control tab then click the plus sign button to stage the fixed changes
+- **Test Code**: After you have fixed the conflicts and before you commit your changes, please run the code by typing `npm run develop` into terminal to make sure you don't have major errors preventing the app to run properly. Remember that this version of your code is going to basically replace whatever is in the `develop` branch currently. So to protect the integrity of our app, it needs to be able to run properly so that when someone else pulls from the develop branch, they won't have to fix the same error too. 
+- **Commit changes**: Blue commit button or type `git commit -m <message>` into the terminal
+- **Push changes**: Type `git push` into terminal
+- **Check GitHub**: Check PR in GitHub to make sure no more merge conflicts exist
+- **Merge into develop branch in GitHub**: Click green button to merge into the `develop` branch. This also closes the PR and you are now done with that PR and your feature branch. Any other changes you want to make to the code after this will need a new ticket, new feature branch and new PR. Please do not push new changes to a close PR or feature branch!
